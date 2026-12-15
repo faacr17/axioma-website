@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Axioma Systems | Desenvolvimento Web &amp; Tecnologia</title>
+
+    <meta
+        name="description"
+        content="Axioma Systems: desenvolvimento web, sistemas digitais, hospedagem e soluções tecnológicas com visão de futuro."
+    >
+
+    <meta name="theme-color" content="#08071a">
+
+    <link rel="icon" type="image/png" href="/img/axioma-logo.jpeg" sizes="32x32">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="/CSS/axioma.css">
+</head>
+
+<body>
+
+    <!-- EFEITOS DE FUNDO ROXO/AZUL + GRADE TECH -->
+    <div class="tech-grid-bg" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-3" aria-hidden="true"></div>
+
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <!-- LOGO -->
+            <a
+                href="#inicio"
+                class="brand"
+                aria-label="Axioma Systems - Página inicial"
+            >
+                <div class="brand-logo-wrap">
+                    <img
+                        src="/img/axioma-logo.jpeg"
+                        alt="Logotipo Axioma Systems"
+                        class="brand-logo"
+                        loading="eager"
+                        decoding="async"
+                    >
+                </div>
+
+                <span class="brand-text">
+                    AXIOMA <span class="highlight">SYSTEMS</span>
+                </span>
+            </a>
+
+
+            <!-- MENU PRINCIPAL -->
+            <nav
+                class="nav-menu"
+                id="nav-menu"
+                aria-label="Menu principal"
+            >
+                <ul class="nav-list">
+                    <li>
+                        <a href="#inicio" class="nav-link" data-i18n="nav_home">
+                            Início
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#servicos" class="nav-link" data-i18n="nav_services">
+                            Serviços
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">
+                            Portfólio
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#sobre" class="nav-link" data-i18n="nav_about">
+                            Sobre
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contato" class="nav-link btn-nav" data-i18n="nav_contact">
+                            Contato
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+
+            <!-- SELETOR DE IDIOMAS -->
+            <div
+                class="lang-switcher"
+                role="group"
+                aria-label="Selecionar idioma"
+            >
+                <button
+                    type="button"
+                    class="lang-btn active"
+                    data-lang="pt"
+                    aria-label="Português"
+                    aria-pressed="true"
+                >
+                    PT
+                </button>
+                <button
+                    type="button"
+                    class="lang-btn"
+                    data-lang="en"
+                    aria-label="English"
+                    aria-pressed="false"
+                >
+                    EN
+                </button>
+                <button
+                    type="button"
+                    class="lang-btn"
+                    data-lang="es"
+                    aria-label="Español"
+                    aria-pressed="false"
+                >
+                    ES
+                </button>
+            </div>
+
+
+            <!-- MENU MOBILE -->
+            <button
+                type="button"
+                class="hamburger"
+                id="hamburger"
+                aria-label="Abrir menu"
+                aria-controls="nav-menu"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ==========================================
+             INÍCIO / HERO
+        =========================================== -->
+        <section id="inicio" class="hero">
+
+            <div class="container hero-grid">
+
+                <!-- APRESENTAÇÃO PRINCIPAL -->
+                <div class="hero-content">
+
+                    <span class="badge" data-i18n="hero_badge">
+                        DESENVOLVIMENTO WEB • TECNOLOGIA • DEVOPS
+                    </span>
+
+                    <div class="hero-title-box">
+                        <h1 class="hero-title" data-i18n="hero_title">
+                            Tecnologia e soluções digitais para levar suas ideias mais longe.
+                        </h1>
+                    </div>
+
+                    <p class="hero-subtitle" data-i18n="hero_subtitle">
+                        Desenvolvemos experiências digitais modernas, sites e soluções
+                        tecnológicas com foco em funcionalidade, desempenho e evolução.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a
+                            href="#contato"
+                            class="btn btn-primary"
+                            data-i18n="hero_cta_primary"
+                        >
+                            Solicitar Proposta
+                        </a>
+
+                        <a
+                            href="#servicos"
+                            class="btn btn-secondary"
+                            data-i18n="hero_cta_secondary"
+                        >
+                            Conhecer Soluções <span class="btn-circle-arrow">↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LOGO ANIMADA + PAINEL TECH DA AXIOMA -->
+                <div class="hero-visual">
+
+                    <div class="tech-frame">
+                        <span class="frame-node node-tl" aria-hidden="true"></span>
+                        <span class="frame-node node-tr" aria-hidden="true"></span>
+                        <span class="frame-node node-bl" aria-hidden="true"></span>
+                        <span class="frame-node node-br" aria-hidden="true"></span>
+
+                        <div class="logo-showcase">
+                            <img
+                                src="/img/axioma-logo.jpeg"
+                                alt="Logotipo da Axioma Systems"
+                                class="hero-logo-3d"
+                                loading="eager"
+                                decoding="async"
+                            >
+                        </div>
+
+                        <!-- SOBRE A AXIOMA SYSTEMS -->
+                        <div class="axioma-intro">
+
+                            <span class="badge badge-purple" data-i18n="axioma_badge">
+                                NOSSA IDENTIDADE
+                            </span>
+
+                            <h2 data-i18n="axioma_title">
+                                Sobre a Axioma Systems
+                            </h2>
+
+                            <p data-i18n="axioma_p1">
+                                A Axioma Systems nasceu da vontade de transformar
+                                conhecimento, criatividade e tecnologia em soluções
+                                digitais que gerem valor.
+                            </p>
+
+                            <p data-i18n="axioma_p2">
+                                Nosso propósito é ir além de criar páginas bonitas.
+                                Buscamos desenvolver experiências modernas, funcionais
+                                e confiáveis, considerando estrutura, desempenho e
+                                possibilidades de crescimento.
+                            </p>
+
+                            <p class="axioma-highlight" data-i18n="axioma_p3">
+                                Tecnologia com propósito, estrutura e visão de futuro.
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CONEXÃO COM O MUNDO DA TECNOLOGIA (FAIXA DE NÓS + LINHA NEON) -->
+            <div class="tech-ecosystem">
+                <div class="container">
+                    <div class="ecosystem-track">
+                        <span class="eco-node"><i class="eco-dot"></i> WEB ARCHITECTURE</span>
+                        <span class="eco-node"><i class="eco-dot"></i> CLOUD &amp; DEPLOY</span>
+                        <span class="eco-node"><i class="eco-dot"></i> DEVOPS PIPELINES</span>
+                        <span class="eco-node"><i class="eco-dot"></i> SMART AUTOMATION</span>
+                        <span class="eco-node"><i class="eco-dot"></i> PYTHON &amp; JS</span>
+                        <span class="eco-node"><i class="eco-dot"></i> SCALABLE SYSTEMS</span>
+                    </div>
+                </div>
+                <div class="neon-wave-line" aria-hidden="true"></div>
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             SERVIÇOS
+        =========================================== -->
+        <section id="servicos" class="section">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2 class="section-title" data-i18n="services_title">
+                        Soluções para o Seu Negócio
+                    </h2>
+
+                    <p class="section-desc" data-i18n="services_desc">
+                        Tecnologia, funcionalidade e soluções pensadas para cada necessidade.
+                    </p>
+
+                </div>
+
+
+                <div class="cards-grid">
+
+                    <!-- SERVIÇO 1 -->
+                    <article class="card interactive-card">
+                        <div class="card-icon">&lt;/&gt;</div>
+                        <h3 data-i18n="srv1_title">
+                            Sites &amp; Aplicações Web
+                        </h3>
+                        <p data-i18n="srv1_desc">
+                            Sites e aplicações responsivas, com design moderno,
+                            navegação intuitiva e adaptação para diferentes dispositivos.
+                        </p>
+                    </article>
+
+                    <!-- SERVIÇO 2 -->
+                    <article class="card interactive-card">
+                        <div class="card-icon">∞</div>
+                        <h3 data-i18n="srv2_title">
+                            Automação &amp; Integrações
+                        </h3>
+                        <p data-i18n="srv2_desc">
+                            Soluções para simplificar tarefas, organizar processos
+                            e explorar possibilidades de automação digital.
+                        </p>
+                    </article>
+
+                    <!-- SERVIÇO 3 -->
+                    <article class="card interactive-card">
+                        <div class="card-icon">☁</div>
+                        <h3 data-i18n="srv3_title">
+                            Hospedagem &amp; Tecnologia
+                        </h3>
+                        <p data-i18n="srv3_desc">
+                            Publicação e hospedagem de sites, organização de projetos
+                            e soluções para manter sua presença digital acessível.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             PORTFÓLIO
+        =========================================== -->
+        <section id="portfolio" class="section section-alt">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2 class="section-title" data-i18n="portfolio_title">
+                        Projetos &amp; Desenvolvimento
+                    </h2>
+
+                    <p class="section-desc" data-i18n="portfolio_desc">
+                        Projetos próprios e estudos práticos que representam
+                        nossa evolução e aplicação de conhecimentos.
+                    </p>
+
+                </div>
+
+
+                <div class="cards-grid">
+
+                    <!-- PROJETO 1 -->
+                    <article class="card interactive-card project-card">
+                        <span class="project-tag" data-i18n="tag_web">
+                            Web &amp; UI
+                        </span>
+                        <h3 data-i18n="proj1_title">
+                            Desenvolvimento Web
+                        </h3>
+                        <p data-i18n="proj1_desc">
+                            Criação de interfaces e páginas responsivas,
+                            com atenção à experiência do usuário e organização do código.
+                        </p>
+                    </article>
+
+                    <!-- PROJETO 2 -->
+                    <article class="card interactive-card project-card">
+                        <span class="project-tag" data-i18n="tag_python">
+                            Python &amp; JavaScript
+                        </span>
+                        <h3 data-i18n="proj2_title">
+                            Programação &amp; Automação
+                        </h3>
+                        <p data-i18n="proj2_desc">
+                            Estudos e projetos práticos para desenvolver lógica,
+                            resolver problemas e explorar possibilidades de automação.
+                        </p>
+                    </article>
+
+                    <!-- PROJETO 3 -->
+                    <article class="card interactive-card project-card">
+                        <span class="project-tag" data-i18n="tag_devops">
+                            GitHub &amp; Infraestrutura
+                        </span>
+                        <h3 data-i18n="proj3_title">
+                            Versionamento &amp; Publicação
+                        </h3>
+                        <p data-i18n="proj3_desc">
+                            Organização de repositórios, controle de versões,
+                            hospedagem e publicação de projetos web.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             SOBRE A FABIANA
+        =========================================== -->
+        <section id="sobre" class="section">
+
+            <div class="container about-grid">
+
+                <!-- FOTO DA FABIANA -->
+                <div class="about-photo-wrapper">
+                    <img
+                        src="/img/Fabi.jpeg"
+                        alt="Fabiana Cristina Santos, desenvolvedora web e fundadora da Axioma Systems"
+                        class="about-photo"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                </div>
+
+
+                <!-- APRESENTAÇÃO PESSOAL -->
+                <div class="about-content">
+
+                    <span class="badge badge-purple" data-i18n="about_badge">
+                        QUEM ESTÁ POR TRÁS DA AXIOMA
+                    </span>
+
+                    <h2 class="section-title about-title" data-i18n="about_title">
+                        Prazer, sou Fabiana.
+                    </h2>
+
+                    <p data-i18n="about_p1">
+                        Meu nome é Fabiana, desenvolvedora web em
+                        constante evolução e apaixonada por tecnologia.
+                        Minha trajetória na programação vem sendo construída
+                        por meio de estudos contínuos e projetos próprios,
+                        nos quais transformo conhecimento em prática.
+                    </p>
+
+                    <p data-i18n="about_p2">
+                        Trabalho com Python, JavaScript, HTML e CSS,
+                        além de utilizar Git e GitHub para versionamento
+                        e organização de projetos. Também tenho experiência
+                        prática com hospedagem e publicação de sites.
+                    </p>
+
+                    <p data-i18n="about_p3">
+                        Meu interesse vai além da criação de interfaces.
+                        Quero compreender cada etapa que faz uma aplicação
+                        funcionar, desde seu desenvolvimento até sua publicação,
+                        infraestrutura e automação. Por isso, direciono meus
+                        estudos para a Engenharia DevOps.
+                    </p>
+
+                    <p data-i18n="about_p4">
+                        Fora da programação, o esporte faz parte da minha rotina.
+                        O futsal e a atividade física reforçam valores que levo
+                        para minha vida: disciplina, foco, trabalho em equipe
+                        e persistência.
+                    </p>
+
+
+                    <!-- CONHECIMENTOS TÉCNICOS -->
+                    <div class="about-skills">
+                        <h3 data-i18n="skills_title">
+                            Conhecimentos e ferramentas
+                        </h3>
+
+                        <div class="skills-list">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag" data-i18n="skill_hosting">
+                                Hospedagem de sites
+                            </span>
+                        </div>
+                    </div>
+
+
+                    <p class="about-quote" data-i18n="about_quote">
+                        Código bem estruturado, entrega contínua e sistemas feitos para não parar.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             CONTATO APRIMORADO
+        =========================================== -->
+        <section id="contato" class="section section-alt">
+
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+
+                    <div class="status-pill">
+                        <span class="status-pulse"></span>
+                        <span>AXIOMA • ONLINE &amp; READY</span>
+                    </div>
+
+                    <h2 class="section-title contact-title-left" data-i18n="contact_title">
+                        Vamos tirar seu projeto do papel?
+                    </h2>
+
+                    <p
+                        class="section-desc contact-desc-left"
+                        data-i18n="contact_desc"
+                    >
+                        Escolha o canal mais rápido para falar comigo
+                        e conte o que você precisa desenvolver.
+                    </p>
+
+
+                    <div class="contact-channels">
+
+                        <!-- WHATSAPP -->
+                        <a
+                            href="https://wa.me/5542988681924"
+                            id="whatsapp-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="channel-card channel-whatsapp"
+                        >
+                            <div class="channel-head">
+                                <span class="channel-icon">⚡</span>
+                                <span class="channel-label">WhatsApp</span>
+                            </div>
+
+                            <strong data-i18n="wa_cta">
+                                Chamar no WhatsApp →
+                            </strong>
+                        </a>
+
+
+                        <!-- EMAIL DIRETO -->
+                        <div class="channel-card channel-email">
+                            <div class="channel-head">
+                                <span class="channel-icon">✉</span>
+                                <span
+                                    class="channel-label"
+                                    data-i18n="email_label"
+                                >
+                                    E-mail direto
+                                </span>
+                            </div>
+
+                            <strong data-i18n="email_cta">
+                                Atendimento por e-mail
+                            </strong>
+
+                            <button
+                                type="button"
+                                class="copy-btn"
+                                id="direct-email-btn"
+                                data-i18n="send_direct_email"
+                            >
+                                Abrir aplicativo de e-mail →
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORMULÁRIO COM FORMSPREE -->
+                <div class="contact-form-panel">
+                    <form
+                        class="contact-form"
+                        id="contact-form"
+                        action="https://formspree.io/f/mjyryrkn"
+                        method="POST"
+                        aria-label="Formulário de contato"
+                    >
+
+                        <div class="form-row">
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                required
+                                autocomplete="name"
+                                data-i18n-placeholder="form_name"
+                                placeholder="Seu nome"
+                                aria-label="Seu nome"
+                            >
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                autocomplete="email"
+                                data-i18n-placeholder="form_email"
+                                placeholder="Seu e-mail"
+                                aria-label="Seu e-mail"
+                            >
+                        </div>
+
+                        <select
+                            id="service-type"
+                            class="form-select"
+                            name="service"
+                            aria-label="Tipo de serviço"
+                        >
+                            <option value="web" data-i18n="opt_web">
+                                Site ou Aplicação Web
+                            </option>
+                            <option value="devops" data-i18n="opt_devops">
+                                Automação ou Soluções DevOps
+                            </option>
+                            <option value="consulting" data-i18n="opt_consulting">
+                                Diagnóstico / Consultoria
+                            </option>
+                        </select>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            required
+                            data-i18n-placeholder="form_message"
+                            placeholder="Conte um pouco sobre seu projeto."
+                            aria-label="Mensagem"
+                        ></textarea>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary btn-submit-full"
+                            data-i18n="form_submit"
+                        >
+                            Enviar Mensagem
+                        </button>
+
+                        <p
+                            class="form-feedback"
+                            id="form-feedback"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         RODAPÉ
+    =========================================== -->
+    <footer class="footer">
+        <div class="footer-neon-line" aria-hidden="true"></div>
+        <div class="container footer-content">
+            <p>
+                &copy; 2026
+                <strong>Axioma Systems</strong>.
+                <span data-i18n="footer_rights">
+                    Todos os direitos reservados.
+                </span>
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="/JS/script.js" defer></script>
+
+</body>
+</html>
